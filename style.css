@@ -1,0 +1,113 @@
+/* Du ký Urban Oasis - style.css */
+
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.main-gradient {
+    background-color: #f3f4f6;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* Animation helpers used by Tailwind animate-in classes */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideInFromBottom {
+    from { transform: translateY(1rem); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes slideInFromRight {
+    from { transform: translateX(100%); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes slideOutToRight {
+    from { transform: translateX(0); opacity: 1; }
+    to { transform: translateX(100%); opacity: 0; }
+}
+
+.animate-in {
+    animation-duration: 0.5s;
+    animation-fill-mode: both;
+}
+
+.fade-in {
+    animation-name: fadeIn;
+}
+
+.slide-in-from-bottom-4 {
+    animation-name: slideInFromBottom;
+}
+
+.slide-in-from-right-full {
+    animation-name: slideInFromRight;
+}
+
+.animate-out.slide-out-to-right-full {
+    animation-name: slideOutToRight;
+}
+
+.animate-out.fade-out {
+    animation-name: fadeIn;
+    animation-direction: reverse;
+}
+
+.duration-500 { animation-duration: 0.5s; }
+.duration-700 { animation-duration: 0.7s; }
+
+/* line-clamp utilities */
+.line-clamp-1 {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 1;
+}
+
+.line-clamp-2 {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+}
+
+/* aspect-video */
+.aspect-video {
+    aspect-ratio: 16 / 9;
+}
+
+/* Table border-collapse */
+table {
+    border-collapse: collapse;
+}
+
+/* Scrollbar for modal content on mobile */
+#modal-content {
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+/* Smooth sidebar transition */
+#sidebar {
+    transition: transform 0.3s ease;
+}
+
+/* Success color used in notifications */
+.bg-success {
+    background-color: #10b981;
+}
+
+.text-success {
+    color: #10b981;
+}
